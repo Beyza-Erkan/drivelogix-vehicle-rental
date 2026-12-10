@@ -1,0 +1,2 @@
+src/test/java/com/drivelogix/service/VehicleServiceTest.java
+src/test/java/com/drivelogix/service/AuthServiceTest.java
