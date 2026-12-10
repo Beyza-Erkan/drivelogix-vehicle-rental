@@ -2,6 +2,8 @@
 
 A Java desktop vehicle rental application built with a layered architecture, object-oriented design patterns, dynamic pricing logic, and custom exception handling.
 
+> **Note:** Developed collaboratively within our team for the *Object-Oriented Programming in Java* course.
+
 ## Key Features & Architecture
 - **OOP Hierarchy & Polymorphism:** `Vehicle` (`Car`, `Motorcycle`, `Truck`) and `User` (`Customer`, `Seller`) hierarchies using inheritance and `@Override` behavior (such as dynamic class multipliers in pricing).
 - **Singleton In-Memory Data Store:** `DataStore` manages users, vehicles, and rentals in memory with seed data for quick testing.
